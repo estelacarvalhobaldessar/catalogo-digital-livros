@@ -11,7 +11,7 @@
     "paginas": 256,
     "descricao": "Romance sobre memoria, ciúme e narrador nao confiavel.",
     "tags": ["classico", "realismo", "enem"],
-    "capa": "./images/dom-casmurro.jpg"
+    "capa": "https://m.media-amazon.com/images/I/810IAPcQmoL._SL1500_.jpg"
   },
   {
     "id": 2,
@@ -24,7 +24,8 @@
     "nota": 4.9,
     "paginas": 224,
     "descricao": "Marco do Realismo brasileiro narrado por um defunto.",
-    "tags": ["realismo", "classico", "vestibular"]
+    "tags": ["realismo", "classico", "vestibular"],
+    "capa": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrwlnozE9EIsMU4kA5H5qXiPJwOHI5MV5S8lt6okDJA&s=10"
   },
   {
     "id": 3,
@@ -37,7 +38,8 @@
     "nota": 4.7,
     "paginas": 304,
     "descricao": "Critica social e filosofia do Humanitismo.",
-    "tags": ["realismo", "filosofia", "enem"]
+    "tags": ["realismo", "filosofia", "enem"],
+    "capa": "https://m.media-amazon.com/images/I/81wuMJ4HXlL._UF1000,1000_QL80_.jpg"
   },
   {
     "id": 4,

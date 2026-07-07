@@ -221,7 +221,7 @@ transform: translateY(-3px);
 box-shadow: 0 24px 56px rgba(33, 35, 31, 0.14);
 }
 .capa-livro {
-min-height: 190px;
+min-height: 500px;
 position: relative;
 overflow: hidden;
 display: grid;
